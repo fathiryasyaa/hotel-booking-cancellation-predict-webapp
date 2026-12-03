@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Staff Dashboard — The Grand Azura Hotel</title>
+  <!-- File CSS & font halaman dashboard staf -->
   <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -11,7 +12,7 @@
 </head>
 <body class="dashboard-body">
 
-  <!-- SIDEBAR -->
+  <!-- Menu samping (Sidebar) dashboard -->
   <aside class="sidebar" id="sidebar">
     <div class="sidebar-logo">
       <span class="logo-symbol">✦</span>
@@ -47,10 +48,10 @@
     </div>
   </aside>
 
-  <!-- MAIN CONTENT -->
+  <!-- Area konten utama di kanan sidebar -->
   <main class="dash-main">
 
-    <!-- TOPBAR -->
+    <!-- Header atas dashboard -->
     <header class="dash-topbar">
       <div class="topbar-left">
         <button class="sidebar-toggle" id="sidebar-toggle">☰</button>
@@ -67,10 +68,10 @@
       </div>
     </header>
 
-    <!-- ── SECTION: OVERVIEW ── -->
+    <!-- Halaman 1: Ringkasan Overview -->
     <section class="dash-section active" id="section-overview">
 
-      <!-- KPI CARDS -->
+      <!-- Kartu angka ringkasan (KPI) -->
       <div class="kpi-grid">
         <div class="kpi-card">
           <div class="kpi-icon kpi-total">📋</div>
@@ -109,7 +110,7 @@
         </div>
       </div>
 
-      <!-- CHART AREA -->
+      <!-- Grafik distribusi & komposisi risiko -->
       <div class="chart-row">
         <div class="chart-card chart-wide">
           <div class="chart-header">
@@ -125,7 +126,7 @@
         </div>
       </div>
 
-      <!-- RECENT BOOKINGS MINI TABLE -->
+      <!-- Tabel reservasi terbaru -->
       <div class="table-card">
         <div class="table-header">
           <h3>Reservasi Terbaru</h3>
@@ -153,7 +154,7 @@
       </div>
     </section>
 
-    <!-- ── SECTION: ALL BOOKINGS ── -->
+    <!-- Halaman 2: Semua data reservasi aktif -->
     <section class="dash-section" id="section-bookings">
       <div class="section-toolbar">
         <h2>Semua Reservasi</h2>
@@ -194,7 +195,7 @@
       </div>
     </section>
 
-    <!-- ── SECTION: HIGH RISK ── -->
+    <!-- Halaman 3: Daftar reservasi risiko tinggi -->
     <section class="dash-section" id="section-high-risk">
       <div class="section-toolbar">
         <h2>⚠️ Reservasi Risiko Tinggi</h2>
@@ -209,7 +210,7 @@
       </div>
     </section>
 
-    <!-- ── SECTION: LOG TERHAPUS ── -->
+    <!-- Halaman 4: Log reservasi yang sudah dihapus -->
     <section class="dash-section" id="section-deleted">
       <div class="section-toolbar">
         <h2>Log Reservasi Terhapus</h2>
@@ -240,7 +241,7 @@
       </div>
     </section>
 
-    <!-- ── SECTION: ANALYTICS ── -->
+    <!-- Halaman 5: Analitik model AI & panduan kebijakan -->
     <section class="dash-section" id="section-analytics">
       <h2>Analitik Model AI</h2>
       <div class="analytics-grid">
@@ -336,7 +337,7 @@
 
   </main>
 
-  <!-- ── DELETE CONFIRMATION MODAL ── -->
+  <!-- Popup konfirmasi hapus reservasi -->
   <div class="modal-overlay hidden" id="delete-modal">
     <div class="modal-card">
       <div class="modal-icon"></div>
@@ -362,8 +363,9 @@
     </div>
   </div>
 
-  <!-- Chart.js: library JavaScript tambahan untuk visualisasi grafik (diperbolehkan di atas HTML5 & CSS) -->
+  <!-- Library Chart.js untuk menggambar grafik -->
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+  <!-- File JavaScript utama dashboard -->
   <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
 </body>
 </html>

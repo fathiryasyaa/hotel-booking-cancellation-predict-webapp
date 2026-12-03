@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Reservasi — The Grand Azura Hotel</title>
+  <!-- File CSS & font halaman reservasi -->
   <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/booking.css') }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -11,7 +12,7 @@
 </head>
 <body>
 
-  <!-- NAVBAR -->
+  <!-- Menu navigasi atas -->
   <nav class="navbar navbar-solid" id="navbar">
     <div class="nav-container">
       <a href="/" class="nav-logo">
@@ -32,7 +33,7 @@
     </div>
   </nav>
 
-  <!-- PAGE HEADER -->
+  <!-- Judul halaman reservasi -->
   <div class="page-header">
     <div class="page-header-overlay"></div>
     <div class="page-header-content">
@@ -42,11 +43,11 @@
     </div>
   </div>
 
-  <!-- FORM SECTION -->
+  <!-- Bagian utama form reservasi -->
   <section class="booking-section">
     <div class="booking-container" style="max-width:960px">
 
-      <!-- STEPS INDICATOR -->
+      <!-- Penanda langkah 1 sampai 4 -->
       <div class="steps-wrapper">
         <div class="steps-bar">
           <div class="step active" id="step-ind-0">
@@ -76,12 +77,12 @@
 
       <form id="booking-form" novalidate>
 
-        <!-- ── STEP 0: PILIH KAMAR ── -->
+        <!-- Langkah 1: Pilih hotel & tipe kamar -->
         <div class="form-step active" id="step-0">
           <div class="form-card">
             <h2 class="form-card-title">Pilih Tipe Kamar</h2>
 
-            <!-- Pilih Hotel di sini, sebelum lihat kamar -->
+            <!-- Pilihan cabang hotel -->
             <div class="hotel-pick-row">
               <label class="hotel-pick-label">Pilih Hotel</label>
               <div class="hotel-pick-group">
@@ -105,7 +106,7 @@
             <p class="room-pick-hint" id="room-pick-hint" style="color:var(--mid);font-size:.88rem;margin-bottom:1.8rem">Menampilkan pilihan kamar di <strong id="hotel-hint-name">City Hotel</strong> (Pusat Kota). Klik kamar yang Anda inginkan.</p>
 
             <div class="room-picker-grid" id="room-picker-grid">
-              <!-- diisi JS -->
+              <!-- Daftar kartu kamar diisi oleh JavaScript -->
             </div>
 
             <p class="room-pick-error hidden" id="room-pick-error">Silakan pilih tipe kamar terlebih dahulu.</p>
@@ -117,12 +118,12 @@
           </div>
         </div>
 
-        <!-- ── STEP 1: INFO TAMU ── -->
+        <!-- Langkah 2: Isi data diri & jumlah tamu -->
         <div class="form-step" id="step-1">
           <div class="form-card">
             <h2 class="form-card-title">Informasi Tamu</h2>
 
-            <!-- Kamar terpilih — ringkasan -->
+            <!-- Ringkasan kamar yang dipilih -->
             <div class="selected-room-banner" id="selected-room-banner"></div>
 
             <div class="form-row">
@@ -159,7 +160,7 @@
               </div>
             </div>
 
-            <!-- Tipe Hotel dipilih di step 0 (hidden di sini untuk submit form) -->
+            <!-- Pilihan hotel sudah diambil dari langkah 1 -->
 
             <div class="form-row three-col">
               <div class="form-group">
@@ -187,13 +188,11 @@
                 </div>
               </div>
             </div>
-            <!-- Peringatan kapasitas -->
+            <!-- Peringatan jika tamu melebihi kapasitas kamar -->
             <p class="capacity-warn hidden" id="capacity-warn"></p>
 
-            <!-- customer_type dihitung otomatis dari jumlah tamu -->
+            <!-- Data otomatis untuk dikirim ke backend -->
             <input type="hidden" id="customer_type" name="customer_type" value="Transient" />
-
-            <!-- Auto-set: saluran pemesanan & distribusi (tidak perlu dipilih tamu) -->
             <input type="hidden" name="market_segment"       value="Online TA" />
             <input type="hidden" name="distribution_channel" value="Direct" />
 
@@ -204,19 +203,19 @@
           </div>
         </div>
 
-        <!-- ── STEP 2: DETAIL MENGINAP ── -->
+        <!-- Langkah 3: Pilih tanggal menginap & detail tambahan -->
         <div class="form-step" id="step-2">
           <div class="form-card">
             <h2 class="form-card-title">Detail Menginap</h2>
 
-            <!-- Kamar terpilih — ringkasan -->
+            <!-- Ringkasan kamar yang dipilih -->
             <div class="selected-room-banner" id="selected-room-banner-2"></div>
 
-            <!-- ── DATE RANGE PICKER ── -->
+            <!-- Pemilih tanggal check-in & check-out -->
             <div class="form-group drp-wrapper" style="grid-column:1/-1">
               <label>Tanggal Menginap <span class="req">*</span></label>
 
-              <!-- Dua input field check-in / check-out -->
+              <!-- Kotak tanggal check-in dan check-out -->
               <div class="drp-inputs" id="drp-inputs">
                 <div class="drp-field" id="drp-field-in">
                   <span class="drp-label">Check-in</span>
@@ -229,10 +228,10 @@
                 </div>
               </div>
 
-              <!-- Summary baris bawah -->
+              <!-- Keterangan jumlah malam menginap -->
               <div class="drp-summary hidden" id="drp-summary"></div>
 
-              <!-- Kalender popup -->
+              <!-- Popup kalender -->
               <div class="drp-calendar hidden" id="drp-calendar">
                 <div class="drp-cal-header">
                   <button type="button" class="drp-nav" id="drp-prev">&#8592;</button>
@@ -243,7 +242,7 @@
               </div>
             </div>
 
-            <!-- Field jam — hanya muncul jika kedatangan hari ini -->
+            <!-- Input jam check-in (muncul jika menginap hari ini) -->
             <div class="form-row hidden" id="checkin-time-row">
               <div class="form-group" style="grid-column:1/-1">
                 <label for="checkin_hour">Jam Check-In Hari Ini <span class="req">*</span></label>
@@ -253,7 +252,7 @@
               </div>
             </div>
 
-            <!-- Hidden fields yang dikirim ke backend -->
+            <!-- Data tanggal tersembunyi untuk dikirim ke backend -->
             <input type="hidden" id="arrival_date_month"        name="arrival_date_month"        value="" />
             <input type="hidden" id="arrival_date_day_of_month" name="arrival_date_day_of_month" value="" />
             <input type="hidden" id="arrival_date_year"         name="arrival_date_year"         value="" />
@@ -279,7 +278,7 @@
               </div>
             </div>
 
-            <!-- Harga otomatis -->
+            <!-- Tampilan harga kamar per malam -->
             <div class="form-row">
               <div class="form-group" style="grid-column:1/-1">
                 <label>Harga per Malam</label>
@@ -318,7 +317,7 @@
               </div>
             </div>
 
-            <!-- hidden field tipe kamar — diisi dari step 0 -->
+            <!-- Kode kamar terpilih untuk dikirim ke backend -->
             <input type="hidden" id="reserved_room_type" name="reserved_room_type" value="A" />
 
             <div class="form-nav">
@@ -328,7 +327,7 @@
           </div>
         </div>
 
-        <!-- ── STEP 3: KONFIRMASI ── -->
+        <!-- Langkah 4: Ringkasan data & tombol konfirmasi -->
         <div class="form-step" id="step-3">
           <div class="form-card">
             <h2 class="form-card-title">Konfirmasi Reservasi</h2>
@@ -348,7 +347,7 @@
         </div>
       </form>
 
-      <!-- RESULT OVERLAY -->
+      <!-- Popup hasil setelah reservasi berhasil -->
       <div class="result-overlay hidden" id="result-overlay">
         <div class="result-card">
           <div class="result-icon" id="result-icon"></div>
@@ -366,6 +365,7 @@
     </div>
   </section>
 
+  <!-- Footer bawah & file JavaScript halaman booking -->
   <footer class="footer footer-minimal">
     <div class="footer-bottom">
       <p>© 2024 The Grand Azura Hotel. Seluruh hak cipta dilindungi.</p>

@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Cek Reservasi — The Grand Azura Hotel</title>
+  <!-- File CSS & font halaman cek reservasi -->
   <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/my_booking.css') }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -11,7 +12,7 @@
 </head>
 <body>
 
-  <!-- NAVBAR -->
+  <!-- Menu navigasi atas -->
   <nav class="navbar navbar-solid" id="navbar">
     <div class="nav-container">
       <a href="/" class="nav-logo">
@@ -31,7 +32,7 @@
     </div>
   </nav>
 
-  <!-- PAGE HEADER -->
+  <!-- Judul halaman cek reservasi -->
   <div class="page-header">
     <div class="page-header-overlay"></div>
     <div class="page-header-content">
@@ -41,10 +42,11 @@
     </div>
   </div>
 
+  <!-- Bagian utama pencarian & pembatalan reservasi -->
   <section class="mybooking-section">
     <div class="mybooking-container">
 
-      <!-- LOOKUP FORM -->
+      <!-- Form cari reservasi tamu -->
       <div class="lookup-card" id="lookup-card">
         <div class="lookup-icon"></div>
         <h2>Temukan Reservasi Anda</h2>
@@ -69,7 +71,7 @@
         </form>
       </div>
 
-      <!-- DAFTAR RESERVASI (jika >1) -->
+      <!-- Daftar pilihan jika tamu punya lebih dari 1 reservasi -->
       <div class="booking-list hidden" id="booking-list">
         <div class="booking-list-header">
           <h2 id="booking-list-title">Reservasi Anda</h2>
@@ -78,7 +80,7 @@
         <div id="booking-list-cards"></div>
       </div>
 
-      <!-- BOOKING DETAIL CARD -->
+      <!-- Detail reservasi dan tombol batalkan -->
       <div class="booking-detail hidden" id="booking-detail">
         <div class="detail-header">
           <div class="detail-header-left">
@@ -116,7 +118,7 @@
         <div class="final-status-box hidden" id="final-status-box"></div>
       </div>
 
-      <!-- CANCEL SUCCESS -->
+      <!-- Tampilan setelah pembatalan berhasil -->
       <div class="cancel-success hidden" id="cancel-success">
         <div class="success-icon"></div>
         <h2>Pembatalan Berhasil</h2>
@@ -138,6 +140,7 @@
     </div>
   </footer>
 
+  <!-- File JavaScript untuk navbar dan cek reservasi -->
   <script src="{{ url_for('static', filename='js/main.js') }}"></script>
   <script src="{{ url_for('static', filename='js/my_booking.js') }}"></script>
 </body>

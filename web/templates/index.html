@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Grand Azura Hotel</title>
+  <!-- File CSS & font halaman utama -->
   <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/index.css') }}" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -11,7 +12,7 @@
 </head>
 <body>
 
-  <!-- navbar -->
+  <!-- Menu navigasi atas -->
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="/" class="nav-logo">
@@ -26,14 +27,14 @@
         <li><a href="/staff/login" class="nav-staff">Staff Login</a></li>
         <li><a href="/booking" class="nav-cta">Pesan Sekarang</a></li>
       </ul>
-      <!-- tombol hamburger untuk mobile -->
+      <!-- Tombol menu untuk tampilan HP -->
       <button class="hamburger" id="hamburger" aria-label="Menu">
         <span></span><span></span><span></span>
       </button>
     </div>
   </nav>
 
-  <!-- hero section -->
+  <!-- Banner utama (Hero) -->
   <section class="hero">
     <div class="hero-overlay"></div>
     <div class="hero-content">
@@ -45,14 +46,14 @@
         <a href="#rooms" class="btn-ghost">Lihat Kamar</a>
       </div>
     </div>
-    <!-- indikator scroll -->
+    <!-- Penanda scroll ke bawah -->
     <div class="hero-scroll">
       <span>Scroll</span>
       <div class="scroll-line"></div>
     </div>
   </section>
 
-  <!-- strip statistik hotel -->
+  <!-- Angka statistik hotel -->
   <section class="stats-strip">
     <div class="stat-item">
       <span class="stat-num">{{ total_rooms or 189 }}</span>
@@ -72,7 +73,7 @@
     </div>
   </section>
 
-  <!-- daftar kamar -->
+  <!-- Daftar pilihan kamar hotel -->
   <section class="rooms-section" id="rooms">
     <div class="section-header">
       <p class="section-eyebrow">Koleksi Kami</p>
@@ -81,7 +82,7 @@
     </div>
     <div class="rooms-grid">
 
-      <!-- kamar deluxe (featured) -->
+      <!-- Kartu kamar Deluxe -->
       <div class="room-card featured">
         <div class="room-img" style="background-image:url('https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800')"></div>
         <div class="room-info">
@@ -104,7 +105,7 @@
         </div>
       </div>
 
-      <!-- kamar standard -->
+      <!-- Kartu kamar Standard -->
       <div class="room-card">
         <div class="room-img" style="background-image:url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800')"></div>
         <div class="room-info">
@@ -126,7 +127,7 @@
         </div>
       </div>
 
-      <!-- junior suite -->
+      <!-- Kartu Junior Suite -->
       <div class="room-card">
         <div class="room-img" style="background-image:url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=800')"></div>
         <div class="room-info">
@@ -148,7 +149,7 @@
         </div>
       </div>
 
-      <!-- presidential suite -->
+      <!-- Kartu Presidential Suite -->
       <div class="room-card">
         <div class="room-img" style="background-image:url('https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800')"></div>
         <div class="room-info">
@@ -173,7 +174,7 @@
     </div>
   </section>
 
-  <!-- fasilitas hotel -->
+  <!-- Bagian fasilitas hotel -->
   <section class="amenities-section" id="amenities">
     <div class="amenities-inner">
       <div class="amenities-text">
@@ -187,7 +188,7 @@
           <div class="amenity-item"><span class="amenity-icon">◈</span><div><strong>Fitness Center</strong><p>Peralatan modern dengan personal trainer tersedia</p></div></div>
         </div>
       </div>
-      <!-- galeri foto fasilitas -->
+      <!-- Galeri foto fasilitas -->
       <div class="amenities-gallery">
         <div class="gallery-main" style="background-image:url('https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800')"></div>
         <div class="gallery-sm gallery-sm-1" style="background-image:url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=400')"></div>
@@ -196,7 +197,7 @@
     </div>
   </section>
 
-  <!-- ulasan tamu -->
+  <!-- Bagian ulasan tamu -->
   <section class="testimonials-section">
     <div class="section-header">
       <p class="section-eyebrow">Ulasan Tamu</p>
@@ -216,7 +217,7 @@
         <p>"Spa-nya luar biasa! Saya merasa sangat rileks setelah sesi perawatan. Pasti akan kembali lagi kesini."</p>
         <div class="testimonial-author">
           <div class="author-avatar">FAZ</div>
-          <div><strong>Fathiryasyaa A.Z</strong><span>Surabaya</span></div>
+          <div><strong>Fathiryasyaa A.Z</strong><span>Tangerang</span></div>
         </div>
       </div>
       <div class="testimonial-card">
@@ -230,7 +231,7 @@
     </div>
   </section>
 
-  <!-- tentang hotel -->
+  <!-- Bagian tentang hotel -->
   <section class="about-section" id="about">
     <div class="about-inner">
       <div class="about-img" style="background-image:url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800')"></div>
@@ -244,13 +245,13 @@
     </div>
   </section>
 
-  <!-- footer -->
+  <!-- Footer bagian bawah -->
   <footer class="footer">
     <div class="footer-inner">
       <div class="footer-brand">
         <span class="logo-symbol">✦</span>
         <span class="logo-text">The Grand Azura</span>
-        <p>Jl. Sudirman No. 88, Jakarta Pusat<br/>Tel. +62 21 5555-8888<br/>Kelompok5@grandazura.com</p>
+        <p>Jl. Margonda Raya No. 100, Pondok Cina, Kecamatan Beji, Kota Depok, Jawa Barat<br/>Tel. +62 81 2114-21495<br/>Kelompok5@grandazura.com</p>
       </div>
       <div class="footer-links">
         <h4>Navigasi</h4>
@@ -279,6 +280,7 @@
     </div>
   </footer>
 
+  <!-- Script animasi navbar dan menu HP -->
   <script src="{{ url_for('static', filename='js/main.js') }}"></script>
 </body>
 </html>

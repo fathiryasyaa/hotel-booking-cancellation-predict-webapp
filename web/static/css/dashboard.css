@@ -1,6 +1,4 @@
-/* =========================================================
-   DASHBOARD.CSS — Staff Dashboard Styles
-   ========================================================= */
+/* CSS utama halaman dashboard staf & layout PMS */
 
 .dashboard-body {
   display: flex;
@@ -8,7 +6,7 @@
   background: #F4F5F7;
 }
 
-/* ── SIDEBAR ─────────────────────────────────────────── */
+/* Menu samping kiri (Sidebar) */
 .sidebar {
   width: 240px;
   background: var(--dark);
@@ -65,7 +63,7 @@
   border-top: 1px solid rgba(255,255,255,0.07);
 }
 
-/* ── MAIN ────────────────────────────────────────────── */
+/* Area konten utama sebelah kanan */
 .dash-main {
   margin-left: 240px;
   flex: 1;
@@ -74,7 +72,7 @@
   min-height: 100vh;
 }
 
-/* ── TOPBAR ──────────────────────────────────────────── */
+/* Header atas halaman dashboard */
 .dash-topbar {
   background: var(--white);
   padding: 1.2rem 2rem;
@@ -158,7 +156,7 @@
   color: var(--light-text);
 }
 
-/* ── SECTIONS ────────────────────────────────────────── */
+/* Halaman tab dashboard yang aktif */
 .dash-section {
   display: none;
   padding: 2rem;
@@ -167,7 +165,7 @@
 .dash-section.active { display: block; animation: fadeIn 0.25s ease; }
 @keyframes fadeIn { from {opacity:0; transform:translateY(6px)} to {opacity:1; transform:translateY(0)} }
 
-/* ── KPI GRID ────────────────────────────────────────── */
+/* Kartu angka ringkasan (KPI) */
 .kpi-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -221,7 +219,7 @@
   color: var(--dark);
 }
 
-/* ── CHART ROW ───────────────────────────────────────── */
+/* Kotak grafik batang & donat */
 .chart-row {
   display: grid;
   grid-template-columns: 2fr 1fr;
@@ -277,7 +275,7 @@
   flex-shrink: 0;
 }
 
-/* ── TABLE CARD ──────────────────────────────────────── */
+/* Kartu & style tabel data */
 .table-card {
   background: var(--white);
   border-radius: var(--radius-lg);
@@ -346,7 +344,7 @@
   font-size: 0.88rem;
 }
 
-/* ── RISK BADGES ─────────────────────────────────────── */
+/* Label warna risiko pembatalan */
 .risk-badge {
   display: inline-block;
   padding: 0.25rem 0.7rem;
@@ -365,7 +363,7 @@
 .prob-cell.medium { color: #9A7000; }
 .prob-cell.low    { color: var(--success); }
 
-/* ── TOOLBAR ─────────────────────────────────────────── */
+/* Kotak pencarian & filter tabel */
 .section-toolbar {
   display: flex;
   align-items: center;
@@ -398,7 +396,7 @@
 .search-input:focus, .filter-select:focus { border-color: var(--gold); }
 .search-input { min-width: 220px; }
 
-/* ── COUNT BADGE ─────────────────────────────────────── */
+/* Badge jumlah reservasi risiko tinggi */
 .count-badge {
   background: var(--danger-bg);
   color: var(--danger);
@@ -408,7 +406,7 @@
   font-weight: 700;
 }
 
-/* ── ALERT BANNER ────────────────────────────────────── */
+/* Banner pemberitahuan / peringatan */
 .alert-banner {
   background: var(--warning-bg);
   border: 1px solid #F0D070;
@@ -422,7 +420,7 @@
 .alert-icon { font-size: 1.1rem; flex-shrink: 0; }
 .alert-banner p { font-size: 0.85rem; color: #6B5000; }
 
-/* ── HIGH RISK CARDS ─────────────────────────────────── */
+/* Kartu daftar tamu risiko tinggi */
 .risk-cards-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
@@ -492,7 +490,7 @@
   text-align: center;
 }
 
-/* ── ANALYTICS ───────────────────────────────────────── */
+/* Bagian analitik model AI */
 .analytics-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -545,7 +543,7 @@
 }
 .model-info-value.highlight { color: var(--success); }
 
-/* ── FEATURE BAR ─────────────────────────────────────── */
+/* Bar fitur paling berpengaruh */
 .feature-bar-list {
   display: flex;
   flex-direction: column;
@@ -584,7 +582,7 @@
   transition: width 1s ease;
 }
 
-/* ── POLICY GUIDE ────────────────────────────────────── */
+/* Panduan kebijakan berdasarkan skor risiko */
 .policy-guide-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -608,7 +606,7 @@
 .policy-item strong { display: block; font-size: 0.95rem; margin-bottom: 0.5rem; }
 .policy-item p { font-size: 0.82rem; color: var(--mid); line-height: 1.65; }
 
-/* ── RESPONSIVE ──────────────────────────────────────── */
+/* Tampilan HP & tablet */
 @media (max-width: 1200px) {
   .kpi-grid { grid-template-columns: repeat(3, 1fr); }
 }
@@ -666,7 +664,7 @@
   .search-wrap input { width: 100%; }
 }
 
-/* ── DELETE BUTTON (tabel row) ───────────────────────── */
+/* Tombol hapus per baris tabel */
 .btn-delete-row {
   background: transparent;
   border: 1.5px solid #f5c6c6;
@@ -685,7 +683,7 @@
   border-color: var(--danger);
 }
 
-/* ── DELETE BUTTON (risk card) ───────────────────────── */
+/* Tombol hapus di kartu risiko tinggi */
 .risk-card-footer {
   display: flex;
   align-items: center;
@@ -713,7 +711,7 @@
   border-color: var(--danger);
 }
 
-/* ── DELETE MODAL ────────────────────────────────────── */
+/* Popup modal konfirmasi hapus & ubah status */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -858,7 +856,7 @@
 }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-/* ── LOG TERHAPUS ────────────────────────────────────── */
+/* Keterangan waktu & alasan di log terhapus */
 .deleted-meta {
   display: flex;
   flex-direction: column;
@@ -874,7 +872,7 @@
   white-space: normal;
 }
 
-/* ── TOAST ───────────────────────────────────────────── */
+/* Notifikasi kecil di bawah layar */
 #dash-toast {
   position: fixed;
   bottom: 2rem;
@@ -898,7 +896,7 @@
   transform: translateX(-50%) translateY(0);
 }
 
-/* ── GUEST INFO & CONTACT CELL ── */
+/* Nama tamu & tombol kontak (Telepon, WA, Email) */
 .guest-info-cell {
   display: flex;
   flex-direction: column;

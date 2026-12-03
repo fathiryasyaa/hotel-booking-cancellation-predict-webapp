@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PMS — Property Management System | The Grand Azura</title>
+  <!-- File CSS & font halaman PMS -->
   <link rel="stylesheet" href="{{ url_for('static', filename='css/main.css') }}" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/pms.css') }}" />
@@ -12,7 +13,7 @@
 </head>
 <body class="dashboard-body">
 
-  <!-- SIDEBAR (sama seperti dashboard) -->
+  <!-- Menu samping (Sidebar) staf -->
   <aside class="sidebar" id="sidebar">
     <div class="sidebar-logo">
       <span class="logo-symbol">✦</span>
@@ -38,7 +39,7 @@
 
   <main class="dash-main">
 
-    <!-- TOPBAR -->
+    <!-- Header atas halaman PMS -->
     <header class="dash-topbar">
       <div class="topbar-left">
         <button class="sidebar-toggle" id="sidebar-toggle">☰</button>
@@ -57,7 +58,7 @@
 
     <div class="pms-body">
 
-      <!-- KPI STRIP -->
+      <!-- Kartu ringkasan jumlah status tamu -->
       <div class="pms-kpi-grid">
         <div class="pms-kpi reserved">
           <span class="pms-kpi-num" id="pms-reserved">0</span>
@@ -81,7 +82,7 @@
         </div>
       </div>
 
-      <!-- FILTER TOOLBAR -->
+      <!-- Kolom pencarian dan tab filter status -->
       <div class="pms-toolbar">
         <input type="text" id="pms-search" placeholder="Cari ID atau nama tamu..." class="search-input" />
         <div class="pms-filter-tabs" id="pms-filter-tabs">
@@ -95,7 +96,7 @@
         </div>
       </div>
 
-      <!-- TAMU TABLE -->
+      <!-- Tabel daftar reservasi dan status tamu -->
       <div class="table-card">
         <div class="table-scroll">
           <table class="data-table">
@@ -121,7 +122,7 @@
     </div>
   </main>
 
-  <!-- ── STATUS UPDATE MODAL ── -->
+  <!-- Popup modal untuk ubah status tamu -->
   <div class="modal-overlay hidden" id="pms-modal">
     <div class="modal-card">
       <div class="modal-icon" id="pms-modal-icon"></div>
@@ -131,7 +132,7 @@
       <p class="pms-current-status-line">Status saat ini: <span id="pms-modal-current" class="pms-status-badge"></span></p>
 
       <div class="pms-action-grid" id="pms-action-grid">
-        <!-- diisi JS -->
+        <!-- Tombol pilihan status diisi oleh JavaScript -->
       </div>
 
       <div class="modal-field" id="pms-note-wrap" style="display:none">
@@ -151,6 +152,7 @@
     </div>
   </div>
 
+  <!-- File JavaScript halaman PMS -->
   <script src="{{ url_for('static', filename='js/pms.js') }}"></script>
 </body>
 </html>

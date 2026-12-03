@@ -1,8 +1,6 @@
-/* =========================================================
-   BOOKING.CSS — Reservation Form Styles
-   ========================================================= */
+/* CSS khusus halaman reservasi */
 
-/* ── PAGE HEADER ─────────────────────────────────────── */
+/* Header atas halaman */
 .page-header {
   position: relative;
   height: clamp(180px, 26vh, 280px);
@@ -39,7 +37,7 @@
   font-size: clamp(0.82rem, 2.5vw, 0.92rem);
 }
 
-/* ── BOOKING SECTION ─────────────────────────────────── */
+/* Wadah utama form reservasi */
 .booking-section {
   background: var(--cream);
   padding: clamp(1.5rem, 3.5vw, 4rem) clamp(0.75rem, 2.5vw, 2rem) clamp(3rem, 6vw, 6rem);
@@ -52,7 +50,7 @@
   position: relative;
 }
 
-/* ── STEPS BAR ───────────────────────────────────────── */
+/* Penanda langkah 1 sampai 4 */
 .steps-wrapper {
   margin-bottom: 2.5rem;
   text-align: center;
@@ -117,7 +115,7 @@
   max-width: 100px;
 }
 
-/* ── FORM STEP ───────────────────────────────────────── */
+/* Tampilan kartu per langkah form */
 .form-step { display: none; }
 .form-step.active { display: block; animation: fadeIn 0.3s ease; }
 @keyframes fadeIn { from { opacity:0; transform: translateY(8px); } to { opacity:1; transform: translateY(0); } }
@@ -136,7 +134,7 @@
   border-bottom: 1px solid var(--border);
 }
 
-/* ── FORM CONTROLS ───────────────────────────────────── */
+/* Kolom input teks & pilihan dropdown */
 .form-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -186,7 +184,7 @@
   margin-top: 0.2rem;
 }
 
-/* ── NUMBER INPUT ────────────────────────────────────── */
+/* Tombol plus-minus jumlah orang & parkir */
 .number-input {
   display: flex;
   align-items: center;
@@ -218,7 +216,7 @@
   border-radius: 0 !important;
 }
 
-/* ── RADIO CARDS ─────────────────────────────────────── */
+/* Kartu pilihan radio */
 .radio-group {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -250,7 +248,7 @@
 .radio-content strong { font-size: 0.9rem; display: block; }
 .radio-content small  { font-size: 0.75rem; color: var(--light-text); }
 
-/* ── FORM NAV ────────────────────────────────────────── */
+/* Tombol Kembali & Selanjutnya */
 .form-nav {
   display: flex;
   justify-content: space-between;
@@ -293,7 +291,7 @@
 }
 .btn-back:hover { border-color: var(--charcoal); color: var(--charcoal); }
 
-/* ── SUMMARY ─────────────────────────────────────────── */
+/* Ringkasan pesanan & estimasi total harga */
 .summary-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -339,7 +337,7 @@
   color: var(--gold);
 }
 
-/* ── SPINNER ─────────────────────────────────────────── */
+/* Animasi loading tombol konfirmasi */
 .spinner {
   width: 16px; height: 16px;
   border: 2px solid rgba(0,0,0,0.2);
@@ -349,7 +347,7 @@
 }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-/* ── RESULT OVERLAY ──────────────────────────────────── */
+/* Popup hasil setelah reservasi berhasil */
 .result-overlay {
   position: fixed;
   inset: 0;
@@ -427,7 +425,7 @@
 }
 .result-actions .btn-ghost:hover { color: var(--charcoal); border-color: var(--charcoal); }
 
-/* ── RESPONSIVE ──────────────────────────────────────── */
+/* Tampilan HP & tablet */
 @media (max-width: 768px) {
   .form-row { grid-template-columns: 1fr; gap: 1rem; margin-bottom: 1.2rem; }
   .form-row.three-col { grid-template-columns: 1fr; gap: 1rem; }
@@ -466,7 +464,7 @@
   .result-actions .btn-primary { width: 100%; justify-content: center; min-height: 48px; }
 }
 
-/* ── ADR DISPLAY (auto price) ────────────────────────── */
+/* Kotak tampilan harga per malam & lead time */
 .adr-display {
   border: 1.5px solid var(--border);
   border-radius: var(--radius);
@@ -491,7 +489,7 @@
   color: var(--light-text);
 }
 
-/* ── ROOM PICKER GRID ────────────────────────────────── */
+/* Daftar kartu pilihan kamar di langkah 1 */
 .room-picker-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
@@ -615,7 +613,7 @@
   background: var(--danger-bg);
 }
 
-/* ── ROOM PICK ERROR ─────────────────────────────────── */
+/* Pesan error jika belum memilih kamar */
 .room-pick-error {
   color: var(--danger);
   font-size: .82rem;
@@ -626,7 +624,7 @@
   margin-top: .5rem;
 }
 
-/* ── SELECTED ROOM BANNER ────────────────────────────── */
+/* Banner ringkasan kamar terpilih */
 .selected-room-banner {
   margin-bottom: 1.5rem;
 }
@@ -667,7 +665,7 @@
 }
 .srb-change:hover { background: var(--gold); color: var(--dark); }
 
-/* ── CAPACITY WARNING ────────────────────────────────── */
+/* Peringatan jika tamu melebihi kapasitas */
 .capacity-warn {
   color: #7A5A00;
   font-size: .82rem;
@@ -742,9 +740,7 @@
   .guest-type-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* ══════════════════════════════════════════════════════════
-   HOTEL PICK ROW (Step 0 — sebelum pilih kamar)
-   ══════════════════════════════════════════════════════════ */
+/* Pilihan cabang hotel di langkah 1 */
 .hotel-pick-row {
   margin-bottom: 1.6rem;
 }
@@ -797,12 +793,10 @@
   .hotel-pick-group { flex-direction: column; }
 }
 
-/* ══════════════════════════════════════════════════════════
-   DATE RANGE PICKER
-   ══════════════════════════════════════════════════════════ */
+/* Pemilih tanggal check-in & check-out */
 .drp-wrapper { position: relative; }
 
-/* ── Input bar (Check-in / Check-out) ── */
+/* Kotak tanggal yang bisa diklik */
 .drp-inputs {
   display: flex;
   align-items: stretch;
@@ -847,7 +841,7 @@
   margin: .5rem 0;
 }
 
-/* ── Summary line ── */
+/* Keterangan total malam menginap */
 .drp-summary {
   margin-top: .6rem;
   font-size: .82rem;
@@ -859,7 +853,7 @@
   font-weight: 700;
 }
 
-/* ── Calendar popup ── */
+/* Kotak popup kalender */
 .drp-calendar {
   position: absolute;
   top: calc(100% + .4rem);
@@ -878,7 +872,7 @@
   to   { opacity:1; transform:translateY(0); }
 }
 
-/* ── Calendar header (month names + nav) ── */
+/* Header nama bulan & tombol geser */
 .drp-cal-header {
   display: flex;
   align-items: center;
@@ -905,14 +899,14 @@
 }
 .drp-nav:hover { background: var(--gold); color: #fff; border-color: var(--gold); }
 
-/* ── Calendar body: two months side by side ── */
+/* Susunan 2 bulan sejajar */
 .drp-cal-body {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 0 2rem;
 }
 
-/* ── Single month grid ── */
+/* Grid 7 hari per minggu */
 .drp-month-grid {
   display: grid;
   grid-template-columns: repeat(7, 1fr);
@@ -928,7 +922,7 @@
 }
 .drp-dow.weekend { color: var(--danger); }
 
-/* ── Day cells ── */
+/* Kotak per tanggal & harga harian */
 .drp-day {
   display: flex;
   flex-direction: column;
@@ -960,7 +954,7 @@
   line-height: 1;
 }
 
-/* Selected start / end */
+/* Warna tanggal check-in & check-out terpilih */
 .drp-day.start, .drp-day.end {
   background: var(--dark) !important;
   color: #fff !important;
@@ -969,7 +963,7 @@
 .drp-day.start .drp-day-price,
 .drp-day.end .drp-day-price { color: rgba(255,255,255,.65); }
 
-/* In-range highlight */
+/* Warna rentang tanggal di antara check-in & check-out */
 .drp-day.in-range {
   background: #fdf5e0;
   border-radius: 0;
@@ -978,7 +972,7 @@
 .drp-day.range-start-edge { border-radius: 6px 0 0 6px; }
 .drp-day.range-end-edge   { border-radius: 0 6px 6px 0; }
 
-/* Tooltip for night count */
+/* Label kecil jumlah malam di atas tanggal selesai */
 .drp-day.end::after {
   content: attr(data-nights);
   position: absolute;

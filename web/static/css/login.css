@@ -1,5 +1,6 @@
-/* ── LOGIN PAGE STYLES ── */
+/* CSS khusus halaman login staf */
 
+/* Warna & ukuran halaman login */
 :root {
   --gold:       #C9A84C;
   --gold-light: #E8C97E;
@@ -24,7 +25,7 @@ body {
   overflow: hidden;
 }
 
-/* ── LEFT PANEL ── */
+/* Kolom kiri: gambar & deskripsi */
 .login-visual {
   flex: 1;
   background:
@@ -66,7 +67,7 @@ body {
   max-width: 380px;
 }
 
-/* ── RIGHT PANEL ── */
+/* Kolom kanan: kotak form login */
 .login-panel {
   width: 420px;
   flex-shrink: 0;
@@ -101,7 +102,7 @@ body {
   color: var(--mid);
 }
 
-/* ── FORM ── */
+/* Input password & tombol lihat password */
 .login-form {
   display: flex;
   flex-direction: column;
@@ -161,7 +162,7 @@ body {
 }
 .toggle-pw:hover { color: var(--dark); }
 
-/* ── ERROR ── */
+/* Kotak pesan error login */
 .login-error {
   background: var(--danger-bg);
   border: 1px solid #f5c6c6;
@@ -175,7 +176,7 @@ body {
   gap: 0.5rem;
 }
 
-/* ── SUBMIT ── */
+/* Tombol masuk */
 .btn-login {
   background: var(--dark);
   color: var(--white);
@@ -196,7 +197,7 @@ body {
 }
 .btn-login:active { transform: translateY(0); }
 
-/* ── FOOTER ── */
+/* Link kembali ke website hotel */
 .login-back {
   margin-top: 1.8rem;
   text-align: center;
@@ -229,7 +230,7 @@ body {
   letter-spacing: 0.04em;
 }
 
-/* ── RESPONSIVE ── */
+/* Tampilan HP: sembunyikan foto kiri */
 @media (max-width: 768px) {
   body {
     flex-direction: column;

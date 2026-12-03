@@ -4,13 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Staff Login — The Grand Azura Hotel</title>
+  <!-- File CSS & font halaman login staf -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}" />
 </head>
 <body>
 
-  <!-- LEFT VISUAL PANEL -->
+  <!-- Bagian kiri: foto & keterangan sistem -->
   <div class="login-visual">
     <div class="login-visual-brand">
       <span class="logo-symbol">✦</span>
@@ -20,9 +21,10 @@
     <p>Dashboard eksklusif untuk staf hotel dalam memantau dan mengelola risiko pembatalan tamu secara real-time dengan bantuan AI.</p>
   </div>
 
-  <!-- RIGHT LOGIN PANEL -->
+  <!-- Bagian kanan: form login staf -->
   <div class="login-panel">
     <div class="login-panel-header">
+      <!-- Logo khusus tampilan HP -->
       <div class="login-mobile-brand">
         <span class="logo-symbol">✦</span>
         <span class="logo-text">The Grand Azura Hotel</span>
@@ -32,8 +34,10 @@
       <p>Masukkan password staff untuk melanjutkan</p>
     </div>
 
+    <!-- Form kirim password ke server -->
     <form class="login-form" method="POST" action="/staff/login">
 
+      <!-- Pesan error jika password salah -->
       {% if error %}
       <div class="login-error">
         {{ error }}
@@ -56,13 +60,14 @@
       <button type="submit" class="btn-login">Masuk →</button>
     </form>
 
+    <!-- Link kembali ke beranda -->
     <p class="login-back">
       <a href="/">← Kembali ke website hotel</a>
     </p>
   </div>
 
   <script>
-    // Toggle show/hide password
+    // Tombol tampilkan / sembunyikan password
     document.getElementById('toggle-pw').addEventListener('click', function () {
       const input = document.getElementById('password');
       const isText = input.type === 'text';

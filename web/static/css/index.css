@@ -1,8 +1,6 @@
-/* =========================================================
-   INDEX.CSS — Landing Page Styles
-   ========================================================= */
+/* CSS khusus halaman utama */
 
-/* ── HERO ──────────────────────────────────────────────── */
+/* Banner utama (Hero) */
 .hero {
   position: relative;
   height: 100vh;
@@ -101,7 +99,7 @@
   50%      { transform: scaleY(0.5); opacity:0.4; }
 }
 
-/* ── AVAILABILITY BAR ────────────────────────────────── */
+/* Bar cek ketersediaan cepat */
 .avail-bar {
   background: var(--white);
   box-shadow: 0 8px 40px rgba(0,0,0,0.12);
@@ -170,7 +168,7 @@
 }
 .btn-avail:hover { background: var(--gold-light); }
 
-/* ── STATS STRIP ─────────────────────────────────────── */
+/* Strip angka statistik hotel */
 .stats-strip {
   background: var(--dark);
   display: flex;
@@ -204,7 +202,7 @@
   color: rgba(255,255,255,0.45);
 }
 
-/* ── ROOMS ───────────────────────────────────────────── */
+/* Daftar kartu kamar hotel */
 .rooms-section {
   max-width: 1280px;
   margin: 0 auto;
@@ -315,7 +313,7 @@
 }
 .btn-room:hover { background: var(--gold); color: var(--dark); }
 
-/* ── AMENITIES ───────────────────────────────────────── */
+/* Bagian fasilitas & galeri foto */
 .amenities-section {
   background: var(--cream);
   padding: 6rem 2rem;
@@ -383,7 +381,7 @@
   border-radius: var(--radius);
 }
 
-/* ── TESTIMONIALS ────────────────────────────────────── */
+/* Kartu ulasan tamu */
 .testimonials-section {
   padding: 6rem 2rem;
   background: var(--white);
@@ -436,7 +434,7 @@
 .testimonial-author strong { display: block; font-size: 0.88rem; }
 .testimonial-author span  { font-size: 0.78rem; color: var(--light-text); }
 
-/* ── ABOUT ───────────────────────────────────────────── */
+/* Bagian tentang hotel */
 .about-section {
   background: var(--dark);
   padding: 6rem 2rem;
@@ -468,7 +466,7 @@
   line-height: 1.8;
 }
 
-/* ── RESPONSIVE ──────────────────────────────────────── */
+/* Tampilan HP & tablet */
 @media (max-width: 1024px) {
   .amenities-inner,
   .about-inner {

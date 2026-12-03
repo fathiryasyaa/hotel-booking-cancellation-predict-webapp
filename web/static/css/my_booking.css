@@ -1,7 +1,6 @@
-/* =========================================================
-   MY_BOOKING.CSS — Guest Booking Lookup & Cancel
-   ========================================================= */
+/* CSS khusus halaman cek & batal reservasi */
 
+/* Header atas halaman */
 .page-header {
   position: relative;
   height: clamp(170px, 25vh, 260px);
@@ -18,7 +17,7 @@
 .mybooking-section { background:var(--cream); padding:clamp(2rem, 4vw, 3.5rem) clamp(0.75rem, 2.5vw, 2rem) 5rem; min-height:60vh; }
 .mybooking-container { max-width:680px; margin:0 auto; }
 
-/* ── LOOKUP CARD ── */
+/* Kartu form pencarian reservasi */
 .lookup-card {
   background:var(--white);
   border-radius:var(--radius-lg);
@@ -64,7 +63,7 @@
 }
 .btn-lookup:hover { background:#2a2a2a; }
 
-/* ── BOOKING DETAIL ── */
+/* Kartu detail reservasi tamu */
 .booking-detail {
   background:var(--white);
   border-radius:var(--radius-lg);
@@ -98,7 +97,7 @@
 .detail-item .d-label { font-size:.7rem; text-transform:uppercase; letter-spacing:.1em; color:var(--light-text); margin-bottom:.25rem; }
 .detail-item .d-value { font-size:.95rem; font-weight:600; color:var(--dark); }
 
-/* ── RISK BOX ── */
+/* Kotak info kebijakan pembatalan */
 .detail-risk-box {
   margin:0 1.5rem 1rem;
   padding:1rem 1.2rem;
@@ -112,7 +111,7 @@
 .detail-risk-box.risk-medium { background:var(--warning-bg); color:#7A5A00; }
 .detail-risk-box.risk-high   { background:var(--danger-bg);  color:var(--danger); }
 
-/* ── CANCEL SECTION ── */
+/* Kotak form pembatalan reservasi */
 .cancel-section {
   margin:0 1.5rem 1.5rem;
   border:1.5px solid #f0d090;
@@ -146,7 +145,7 @@
 .btn-cancel-booking:hover   { background:#a93226; }
 .btn-cancel-booking:disabled { opacity:.6; cursor:not-allowed; }
 
-/* ── FINAL STATUS (already canceled/checked-in) ── */
+/* Kotak info jika reservasi sudah selesai atau batal */
 .final-status-box {
   margin:0 1.5rem 1.5rem;
   padding:1.2rem;
@@ -160,7 +159,7 @@
 .final-status-box.st-checkout { background:#EEF3FF; color:#2A4A9A; }
 .final-status-box.st-noshow   { background:#F5F5F5; color:#555; }
 
-/* ── PMS STATUS BADGE (di halaman tamu) ── */
+/* Label warna status reservasi tamu */
 .pms-status-guest {
   display:inline-block; padding:.25rem .8rem; border-radius:20px;
   font-size:.72rem; font-weight:700; letter-spacing:.04em;
@@ -172,7 +171,7 @@
 .pms-status-guest.canceled_staff { background:var(--danger-bg); color:var(--danger); }
 .pms-status-guest.no_show        { background:#F5F5F5; color:#666; }
 
-/* ── CANCEL SUCCESS ── */
+/* Tampilan sukses setelah pembatalan */
 .cancel-success {
   background:var(--white); border-radius:var(--radius-lg);
   box-shadow:var(--shadow); padding:3rem 2rem; text-align:center;
@@ -188,7 +187,7 @@
 .cancel-success p { font-size:.88rem; color:var(--mid); margin-bottom:2rem; line-height:1.7; }
 .success-actions { display:flex; gap:1rem; justify-content:center; flex-wrap:wrap; }
 
-/* ── SPINNERS ── */
+/* Animasi loading tombol */
 .spinner-dark {
   width:16px; height:16px;
   border:2px solid rgba(0,0,0,.15);
@@ -238,7 +237,7 @@
   }
 }
 
-/* ── BOOKING LIST (multiple results) ─────────────────── */
+/* Daftar pilihan jika tamu punya lebih dari 1 reservasi */
 .booking-list {
   background: var(--white);
   border-radius: var(--radius-lg);
